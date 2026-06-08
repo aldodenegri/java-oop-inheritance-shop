@@ -6,6 +6,10 @@ public class Cuffie extends Prodotto {
         this.colore = colore;
         this.wireless = wireless;
     }
-
-
+    public String getColore() {
+        return colore;
+    }
+    public boolean getWireless() {
+        return wireless;
+    }
 }
