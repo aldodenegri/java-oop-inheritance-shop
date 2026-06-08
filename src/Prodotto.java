@@ -5,12 +5,12 @@ public class Prodotto {
     private double prezzo;
     private int iva;
 
-    public Prodotto(int codice, String nome, String marca, double prezzo, int iva) {
+    public Prodotto(int codice, String nome, String marca, double prezzo) {
         this.codice = codice;
         this.nome = nome;
         this.marca = marca;
         this.prezzo = prezzo;
-        this.iva = iva;
+        this.iva = 22; // IVA di default
     }   
     public int getCodice() {
         return codice;
@@ -36,10 +36,11 @@ public class Prodotto {
     public int getIva() {
         return iva;
     }
-    public void setIva(int iva) {
-        this.iva = iva;
-    }   
     public double getPrezzoIva() {
         return Math.round((prezzo + (prezzo * iva / 100)) * 100.0) / 100.0;
+    }
+    @Override
+    public String toString() {
+        return "codice=" + codice + ", nome=" + nome;
     }
 }
